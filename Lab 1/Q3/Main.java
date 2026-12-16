@@ -21,7 +21,7 @@ public class Main {
         Node head = null;
         Node tail = null;
 
-        // Create the doubly linked list
+        
         for (int i = 0; i < n; i++) {
             int value = sc.nextInt();
             Node newNode = new Node(value);
@@ -39,14 +39,14 @@ public class Main {
         int x = sc.nextInt();
         int p = sc.nextInt();
 
-        // Find the node at index P
+        
         Node current = head;
 
         for (int i = 0; i < p; i++) {
             current = current.next;
         }
 
-        // Insert the new node after the node at index P
+        
         Node newNode = new Node(x);
 
         newNode.next = current.next;
@@ -60,7 +60,7 @@ public class Main {
 
         current.next = newNode;
 
-        // Print from head to tail
+        
         Node temp = head;
         while (temp != null) {
             System.out.print(temp.data + " ");
@@ -69,7 +69,7 @@ public class Main {
 
         System.out.println();
 
-        // Print from tail to head
+        
         temp = tail;
         while (temp != null) {
             System.out.print(temp.data + " ");
