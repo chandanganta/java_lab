@@ -21,7 +21,7 @@ public class Main {
         Node head = null;
         Node tail = null;
 
-        // Create the doubly linked list
+        
         for (int i = 0; i < n; i++) {
             int value = sc.nextInt();
             Node newNode = new Node(value);
@@ -36,7 +36,7 @@ public class Main {
             }
         }
 
-        // Check whether the list is a palindrome
+        
         Node left = head;
         Node right = tail;
         boolean isPalindrome = true;
