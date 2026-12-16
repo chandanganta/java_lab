@@ -36,7 +36,7 @@ public class Main {
             }
         }
 
-        // Print from head to tail
+        
         Node temp = head;
 
         while (temp != null) {
@@ -46,7 +46,7 @@ public class Main {
 
         System.out.println();
 
-        // Print from tail to head
+        
         temp = tail;
 
         while (temp != null) {
