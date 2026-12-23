@@ -1,0 +1,22 @@
+class Solution {
+    public String removeOuterParentheses(String s) {
+        char[] chars = new char[s.length()];
+        int opened = 0;
+        int idx = 0;
+
+        for (char c : s.toCharArray()) {
+            if (c == '(') {
+                if (opened > 0) {
+                    chars[idx++] = c;
+                }
+                opened++;
+            } else {
+                opened--;
+                if (opened > 0) {
+                    chars[idx++] = c;
+                }
+            }
+        }
+        return new String(chars, 0, idx);
+    }
+}
